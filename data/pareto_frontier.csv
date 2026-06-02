@@ -1,0 +1,5 @@
+Model Name,Short_Name,Latency_ms,Macro_F1
+Optimized DAPT,Optimized DAPT,31.42,0.7995
+Base DistilBERT,Base Distil,93.64,0.8047
+DAPT-DistilBERT,DAPT-Distil,94.3,0.8091
+XLM-R Base,XLM-R Base,186.58,0.8317

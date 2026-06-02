@@ -1,0 +1,3 @@
+Model Name,Short_Name,Latency_ms
+DAPT-DistilBERT,DAPT-Distil,93.64
+Optimized DAPT,Optimized DAPT,31.42
